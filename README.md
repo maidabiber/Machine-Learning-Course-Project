@@ -1,5 +1,7 @@
 # Telco Customer Churn
 
+Ovaj projektni zadatak izradile smo u okviru predmeta **Mašinsko učenje** u prvom semestru master studija na Odsjeku za računarstvo i informatiku Elektrotehničkog fakulteta Univerziteta u Sarajevu (UNSA).
+
 Predviđanje odlaska korisnika telekomunikacijskog operatera na osnovu ugovora, usluga i troškova. Od 7.043 korisnika u skupu, njih 1.869 napustilo je operatera.
 
 [Izvještaj (PDF)](docs/izvjestaj.pdf) · [Poređenje modela](notebooks/04-ansambli.ipynb) · [Pokretanje](#pokretanje)
