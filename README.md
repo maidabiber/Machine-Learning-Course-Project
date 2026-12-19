@@ -21,7 +21,7 @@ Za svaki model prag je odabran na validacijskom skupu prema F1-mjeri za klasu `C
 
 ## Analiza i modeli
 
-1. [Priprema podataka](notebooks/01-priprema.ipynb) — raspodjele, korelacije, nedostajuće vrijednosti i kodiranje.
+1. [Priprema podataka](notebooks/01-data-analysis-and-preprocessing.ipynb) — raspodjele, korelacije, nedostajuće vrijednosti i kodiranje.
 2. [Stablo odlučivanja](notebooks/02-decision-tree.ipynb) — balansiranje klasa, obrezivanje i važnost atributa.
 3. [XGBoost](notebooks/03-xgboost.ipynb) — pretraga 216 konfiguracija i izbor praga.
 4. [Ansambli](notebooks/04-ansambli.ipynb) — poređenje devet konfiguracija i analiza grešaka.
